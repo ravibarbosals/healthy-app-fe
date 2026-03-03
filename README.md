@@ -1,4 +1,4 @@
-# healthy-app-fe
+# Healthy-app-fe
 Front-End College project to create a healthy app
 
 ## 📌 Sobre o Projeto
